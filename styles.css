@@ -252,3 +252,151 @@ footer span{float:right}
  .metric-row{gap:6px}.metric-box{padding:9px}
  .profile-hero{flex-wrap:wrap}.profile-hero button{margin-left:0}
 }
+
+
+/* Readability pass: increase the overall interface scale */
+body{font-size:14px}
+.sidebar{width:252px;padding:24px 15px 15px}
+.main{margin-left:252px;width:calc(100% - 252px)}
+.brand{gap:11px;padding:0 10px 25px}
+.brand-mark{width:31px;height:31px;font-size:17px}
+.brand b{font-size:18px}
+.brand small{font-size:8px}
+.school-switch{padding:10px;gap:10px;margin-bottom:24px}
+.school-avatar{width:30px;height:30px;font-size:12px}
+.school-meta b{font-size:10px}
+.school-meta small{font-size:9px}
+.nav-label{font-size:9px;padding:0 11px 9px}
+.nav{gap:3px}
+.nav-item{font-size:11px;gap:11px;padding:9px 11px;min-height:36px}
+.nav-item>span{font-size:14px;width:16px}
+.nav-item em{font-size:9px}
+.nav-item i{font-size:8px}
+.help-card{padding:13px}
+.help-card b{font-size:11px}
+.help-card p{font-size:9px}
+.help-card button{font-size:9px}
+.user-mini b{font-size:10px}
+.user-mini small{font-size:9px}
+.topbar{height:66px;padding:0 36px}
+.crumb{font-size:11px}
+.top-actions{gap:15px}
+.searchbox{width:210px;padding:8px 10px}
+.searchbox input{font-size:10px}
+.icon-btn{font-size:16px}
+.top-avatar{width:30px;height:30px}
+.content{padding:31px 36px 27px}
+.welcome-row{margin-bottom:22px}
+.eyebrow{font-size:9px}
+.live-pill{font-size:8px;padding:4px 7px}
+.welcome-row h1{font-size:27px;margin:9px 0 5px}
+.welcome-row p{font-size:11px}
+.btn{font-size:10px;padding:9px 14px}
+.stats-grid{gap:13px;margin-bottom:14px}
+.stat-card{padding:16px 17px 14px}
+.stat-top{font-size:10px}
+.stat-icon{width:29px;height:29px;font-size:13px}
+.stat-card>strong{font-size:26px;margin:9px 0 4px}
+.unit{font-size:16px}
+.stat-foot{font-size:9px}
+.dashboard-grid,.bottom-grid{gap:13px}
+.panel{padding:17px 18px}
+.panel-head h3,.panel h3{font-size:12px}
+.panel-head p{font-size:9px}
+.panel-head select{font-size:9px;padding:7px 9px}
+.text-btn{font-size:9px}
+.chart-legend{font-size:9px;margin-top:17px}
+.chart{height:145px;gap:17px}
+.bar-label{font-size:8px}
+.chart-foot{font-size:9px;margin-top:28px}
+.chart-foot b{font-size:11px}
+.chart-foot small{font-size:9px}
+.schedule-list{margin-top:12px}
+.schedule-item{gap:10px;padding:10px 0}
+.time{width:37px;font-size:10px}
+.time small{font-size:8px}
+.schedule-color{height:30px}
+.schedule-info b{font-size:10px}
+.schedule-info small{font-size:8px}
+.status-tag{font-size:8px;padding:4px 7px}
+.learning-feature{padding:15px;margin-top:12px}
+.course-chip{font-size:8px}
+.course-date{font-size:9px}
+.learning-feature h2{font-size:16px}
+.learning-feature p{font-size:9px}
+.course-meta{font-size:8px}
+.progress-row{font-size:8px}
+.mini-metrics b{font-size:14px}
+.mini-metrics small{font-size:8px}
+.count-badge{font-size:9px}
+.attention-list button{gap:10px;padding:9px 0}
+.attention-icon{width:26px;height:26px;font-size:11px}
+.attention-list b{font-size:9px}
+.attention-list small{font-size:8px}
+.activity{gap:9px;padding:9px 0}
+.activity-avatar{width:28px;height:28px;font-size:8px}
+.activity b{font-size:9px}
+.activity small,.activity time{font-size:8px}
+.quick-actions{gap:8px}
+.quick-actions button{padding:10px}
+.qa-icon{width:26px;height:26px;font-size:13px}
+.quick-actions b{font-size:9px}
+.quick-actions small{font-size:8px}
+footer{padding:15px 36px;font-size:9px}
+.page-title{margin-bottom:20px}
+.page-title h1{font-size:25px}
+.page-title p{font-size:10px}
+.table-tools{padding:14px 16px}
+.table-tools input{font-size:9px;padding:8px 10px;width:235px}
+.data-table th{font-size:8px;padding:11px 15px}
+.data-table td{font-size:9px;padding:12px 15px}
+.data-table td strong{font-size:9px}
+.person .user-avatar{width:26px;height:26px;font-size:8px}
+.pill{font-size:8px;padding:4px 7px}
+.info-box{padding:14px}
+.info-box b{font-size:10px}
+.info-box p,.muted-note{font-size:9px}
+.module-grid{gap:12px}
+.module-card{padding:16px}
+.module-card h3{font-size:12px}
+.module-card p{font-size:9px}
+.module-card button{font-size:9px}
+.metric-row{gap:10px;margin:14px 0}
+.metric-box{padding:12px}
+.metric-box b{font-size:19px}
+.metric-box small{font-size:8px}
+.week-row{gap:8px;margin-top:14px}
+.week-day{padding:11px}
+.week-day small,.week-day span{font-size:8px}
+.week-day b{font-size:10px}
+.profile-hero{padding:17px;gap:14px}
+.profile-big{width:48px;height:48px;font-size:16px}
+.profile-hero h2{font-size:16px}
+.profile-hero p{font-size:9px}
+.modal{padding:24px}
+.modal h2{font-size:19px}
+.modal>p{font-size:10px}
+.field label{font-size:9px}
+.field input,.field select{font-size:10px;padding:10px}
+@media(max-width:1120px){
+ .sidebar{width:224px}
+ .main{margin-left:224px;width:calc(100% - 224px)}
+ .content{padding:26px 23px}
+ .topbar{padding:0 23px}
+}
+@media(max-width:760px){
+ .sidebar{width:252px}
+ .main{margin:0;width:100%}
+ .topbar{height:60px;padding:0 14px}
+ .content{padding:23px 14px}
+ .welcome-row h1{font-size:23px}
+ .stat-card{padding:13px}
+ .page-title h1{font-size:23px}
+ footer{padding:13px 14px}
+}
+@media(max-width:430px){
+ .topbar{padding:0 11px}
+ .content{padding:20px 12px}
+ .welcome-row h1{font-size:22px}
+ .stat-card>strong{font-size:24px}
+}
