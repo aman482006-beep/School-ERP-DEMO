@@ -569,3 +569,66 @@ footer{padding:15px 38px;background:#fff;font-size:9px;border-top:1px solid #e8e
  .page-title h1{font-size:23px}
  footer{padding:13px 14px}
 }
+
+
+/* Responsive corrections: keep the two-column desktop composition from leaking into phones */
+@media(max-width:760px){
+  .main{min-width:0;width:100%;margin:0}
+  .dashboard-grid,.bottom-grid,.two-col{grid-template-columns:minmax(0,1fr)!important}
+  .crumb{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .top-actions{flex-shrink:0;gap:8px;min-width:0}
+  .searchbox{width:100px;min-width:0}
+}
+@media(max-width:430px){
+  .top-actions .icon-btn{display:none}
+  .searchbox{width:96px}
+}
+
+/* Final type and spacing scale: a touch more generous at regular desktop sizes */
+.brand b{font-size:19px}
+.school-meta b{font-size:11px}
+.school-meta small{font-size:9px}
+.nav-label{font-size:9px}
+.nav-item{font-size:12px;min-height:39px;padding:10px 12px}
+.nav-item>span{font-size:15px}
+.help-card b{font-size:12px}.help-card p{font-size:10px}.help-card button{font-size:10px}
+.user-mini b{font-size:11px}.user-mini small{font-size:9px}
+.topbar{height:70px}
+.crumb{font-size:12px}
+.searchbox{width:225px;padding:9px 11px}.searchbox input{font-size:10px}
+.content{padding:35px 40px 30px}
+.eyebrow{font-size:10px}.live-pill{font-size:8px}
+.welcome-row h1{font-size:29px}.welcome-row p{font-size:12px}
+.btn{font-size:10px;padding:10px 15px}
+.stat-card{padding:18px 19px 16px}.stat-top{font-size:11px}.stat-card>strong{font-size:28px}.stat-foot{font-size:9px}
+.panel{padding:19px 20px}.panel-head h3,.panel h3{font-size:13px}.panel-head p{font-size:10px}
+.chart-legend{font-size:10px}.chart-foot{font-size:10px}.chart-foot b{font-size:12px}
+.schedule-item{padding:11px 0}.time{font-size:10px}.schedule-info b{font-size:11px}.schedule-info small{font-size:9px}.status-tag{font-size:8px}
+.learning-feature{padding:17px}.learning-feature h2{font-size:17px}.learning-feature p{font-size:10px}.course-meta,.progress-row{font-size:9px}.course-chip{font-size:8px}
+.attention-list b{font-size:10px}.attention-list small{font-size:9px}
+.activity b{font-size:10px}.activity small,.activity time{font-size:9px}
+.quick-actions b{font-size:10px}.quick-actions small{font-size:9px}.quick-actions button{padding:12px}
+.page-title h1{font-size:26px}.page-title p{font-size:11px}
+.table-tools input{font-size:10px}.data-table th{font-size:9px;padding:13px 16px}.data-table td{font-size:10px;padding:14px 16px}
+.module-card h3{font-size:13px}.module-card p{font-size:10px}.module-card button{font-size:10px}
+.metric-box b{font-size:21px}.metric-box small{font-size:9px}
+.info-box b{font-size:11px}.info-box p,.muted-note{font-size:9px}
+@media(max-width:1120px){
+ .stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .content{padding:29px 24px 26px}
+ .topbar{padding:0 24px}
+}
+@media(max-width:980px){
+ .dashboard-grid,.bottom-grid{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:760px){
+ .content{padding:23px 14px}
+ .welcome-row h1{font-size:23px}
+ .panel{padding:15px}
+ .page-title h1{font-size:23px}
+}
+@media(max-width:760px){
+ .panel{min-width:0;max-width:100%}
+ .panel .data-table{display:block;max-width:100%;width:100%;overflow-x:auto;white-space:nowrap;min-width:0;table-layout:fixed}
+ .panel .data-table th,.panel .data-table td{white-space:normal;overflow-wrap:anywhere}
+}
