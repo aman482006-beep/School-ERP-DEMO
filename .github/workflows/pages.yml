@@ -39,7 +39,7 @@ jobs:
         env:
           VITE_STATIC_DEMO: '1'
           GITHUB_PAGES: 'true'
-          PAGES_BASE_PATH: '/School-ERP-DEMO/'
+          PAGES_BASE_PATH: '/startup-ERP-TECH-DEMO/'
       - name: Add SPA fallback
         run: cp dist/index.html dist/404.html
         working-directory: source/frontend/school-app
