@@ -1,0 +1,3 @@
+[submodule "gegok12"]
+	path = gegok12
+	url = https://github.com/Gego-K12/gegok12.git
