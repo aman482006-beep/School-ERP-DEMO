@@ -1,0 +1,62 @@
+name: Publish Fernhill School preview
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '*/15 * * * *'
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out preview repository
+        uses: actions/checkout@v4
+      - name: Fetch the current Fernhill source
+        run: git clone --depth 1 https://github.com/aman482006-beep/startup-ERP-TECH-DEMO.git source
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: source/frontend/school-app/package-lock.json
+      - name: Install frontend dependencies
+        run: npm ci
+        working-directory: source/frontend/school-app
+      - name: Build the static school preview
+        run: npm run build
+        working-directory: source/frontend/school-app
+        env:
+          VITE_STATIC_DEMO: '1'
+          GITHUB_PAGES: 'true'
+          PAGES_BASE_PATH: '/School-ERP-DEMO/'
+      - name: Add SPA fallback
+        run: cp dist/index.html dist/404.html
+        working-directory: source/frontend/school-app
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: source/frontend/school-app/dist
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Publish site
+        id: deployment
+        uses: actions/deploy-pages@v4
