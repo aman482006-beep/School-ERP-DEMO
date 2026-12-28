@@ -1,0 +1,12 @@
+{
+  "name": "campusos-demo",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Static CampusOS demonstration and structure checks",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

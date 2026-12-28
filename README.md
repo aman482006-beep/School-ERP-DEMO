@@ -29,3 +29,27 @@ This is a **front-end POC**, not a production ERP. All records and KPIs are synt
 
 ## Suggested next build phase
 Institution-scoped authentication, roles, PostgreSQL persistence, audited roster import, real attendance and assignment workflows, consent/retention controls, then selected Google Classroom / Workspace integrations.
+
+
+## Project structure
+
+- `index.html` — static CampusOS demo page.
+- `css/styles.css` — existing demo styles (moved without changing CSS rules).
+- `js/app.js` — existing demo interactions and synthetic records (moved without changing JavaScript logic).
+- `tests/demo-structure.test.mjs` — lightweight structure regression tests.
+
+The demo remains static and uses synthetic data. No backend, database or live student records are added by this maintenance change.
+
+## Run the demo
+
+Open `index.html` directly in a browser. No build step or package installation is required.
+
+## Run structure checks
+
+Node.js 18 or newer is required for the built-in test runner. No third-party packages are needed.
+
+```bash
+npm test
+```
+
+The checks verify the relocated assets and guard a few identifying demo labels; they are not end-to-end browser tests.
